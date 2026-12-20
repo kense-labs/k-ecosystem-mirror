@@ -1,7 +1,7 @@
 namespace ecosystem_mirror;
 
 import std;
-import .internal.core;
+import .internal.ecosystem_mirror_core;
 
 struct MirrorHit {
     ok:          bool = false,
@@ -16,7 +16,7 @@ fn mirror_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn locate_copy(pkgs: const i64[:], vers: const i64[:], verified: const bool[:], n: i64, pkg_id: i64, ver: i64) -> MirrorHit {
-    if !core::valid_req(pkg_id, ver) || n <= 0 || n > pkgs.len || n > vers.len || n > verified.len {
+    if !ecosystem_mirror_core::valid_req(pkg_id, ver) || n <= 0 || n > pkgs.len || n > vers.len || n > verified.len {
         return MirrorHit { ok: false, rc: 1, .. };
     }
     for i in 0..n {

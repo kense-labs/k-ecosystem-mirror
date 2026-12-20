@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_mirror_core;
 
 import std;
 
