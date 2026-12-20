@@ -1,0 +1,8 @@
+{
+  "scope": "依赖离线镜像目录定位器，按 (pkg_id, version) 匹配镜像副本并强制仅返回已校验完整的镜像节点。",
+  "domain": "包 ID、版本号与镜像完整性标记共 16 组镜像定位验证。",
+  "mutant": [
+    "        if pkgs[i] == pkg_id && vers[i] == ver && verified[i] {",
+    "        if pkgs[i] == pkg_id && vers[i] == ver {"
+  ]
+}

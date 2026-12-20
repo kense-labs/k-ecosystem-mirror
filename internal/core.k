@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn valid_req(p: i64, v: i64) -> bool {
+    return p > 0 && v > 0;
+}
