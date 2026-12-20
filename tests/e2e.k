@@ -11,5 +11,10 @@ fn main() {
     let unv = ecosystem_mirror::locate_copy(ps[..], vs[..], ok[..], 2, 10, 1);
     assert(!unv.ok && unv.rc == 2);
     assert(ecosystem_mirror::mirror_diagnostic(unv.rc) == "verified_mirror_copy_not_found");
+
+    let e1 = ecosystem_mirror::locate_copy(ps[..], vs[..], ok[..], 2, 0, 1);
+    assert(!e1.ok && e1.rc == 1);
+    assert(ecosystem_mirror::mirror_diagnostic(0) == "ok");
+    assert(ecosystem_mirror::mirror_diagnostic(1) == "invalid_package_or_version_query");
     print("E2E OK");
 }
