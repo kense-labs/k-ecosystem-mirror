@@ -1,6 +1,6 @@
 # k-ecosystem-mirror
 
-K1992 · 依赖镜像目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1992 · 依赖镜像目录 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 依赖离线镜像目录定位器，按 (pkg_id, version) 匹配镜像副本并强制仅返回已校验完整的镜像节点。
 
@@ -11,7 +11,7 @@ K1992 · 依赖镜像目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_mirror;`：
 
 ```sh
-k add kense-labs/k-ecosystem-mirror --version "^0.1.0"
+k add kense-labs/k-ecosystem-mirror --version "^0.1.1"
 k lock
 k audit
 ```
